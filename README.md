@@ -17,3 +17,16 @@ IQ-OTH/NCCD Patient-Level Annotated dataset (Mendeley Data, DOI 10.17632/dhzdww8
 
 ## Limitations
 Small dataset from a single source; no external or clinical validation.
+
+
+## Results
+5-fold patient-level cross-validation, slice-level metrics (mean ± std)
+
+| Model | Recall | Precision | ROC AUC |
+|---|---|---|---|
+| Custom CNN | 0.606 ± 0.204 | 0.657 ± 0.083 | 0.561 ± 0.085 |
+| MobileNetV2 | 0.952 ± 0.054 | 0.948 ± 0.033 | 0.988 ± 0.014 |
+| EfficientNetB0 | 0.939 ± 0.082 | 0.934 ± 0.061 | 0.982 ± 0.028 |
+
+![ROC curve](roc_mobilenet.png)
+![Confusion matrix](confusion_mobilenet.png)
