@@ -1,4 +1,4 @@
-# LungScan AI
+# Lung Cancer Detection
 Classifies lung CT slices as normal or malignant, with Grad-CAM explanations.
 
 **Educational project only. Not for medical diagnosis.**
