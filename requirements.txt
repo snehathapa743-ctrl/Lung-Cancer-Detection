@@ -1,0 +1,9 @@
+tensorflow
+opencv-python-headless
+numpy<2.6
+pandas
+scikit-learn
+streamlit
+matplotlib
+fpdf2
+plotly
